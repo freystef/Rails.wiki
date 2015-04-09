@@ -1,25 +1,16 @@
 # Rails 2.x Roadmap
 
-## Rails 2.0 Features
+## 2.0 Rails Improvements
 
-### Tile laying
-
-**Done:** 
-
-* Standard, special and home tile lays, Token relays
-* UI improvments
-
-### Token laying
+### Tile and Token lays
 
 **Done:** 
- 
- *  Standard, Special and Bonus token lays
- * Improved UI to select token
 
-### Train buying
+* Full rule complying Tile and Token lays
 
-**TODO (2.1):** 
-Check if route is available => force train buying.
+**TODO:**
+
+* Special tile and token lays: Cover all edge cases / rules ambiguities, see separate document on Special Privates
 
 ### Total worth calculation
 
@@ -27,74 +18,17 @@ Check if route is available => force train buying.
 
 **TODO:**
 
-* Add valuable interface
-* Implement interface on certificates
-* Define valuable portfolios
-
-### UI Tables
-
-**Done:** Prototype available, testing possible in 18NL (and 18Lummer)
-
-**TODO (2.1):** Add missing functionality.
-
-### Create UI Hierarchy
-
-Create a class hierarchy for the swing UI classes similar to the one for the Rails core engine.
-
-**Done:** Define interfaces (UIRoot, UIItem)
-
-**TODO (2.1):** Implement interfaces
-
-### Merging RailsItem and RailsModel
-
-Let RailsItem implement Model by Default and drop RailsModel abstract class.
-
-Advantage: This reduces complexity of the class hierarchy with little performance cost.
-
-**TODO (2.1)**: Should this be done?
-    
-### XML terrain definition
-
-**TODO(2.1):**
-Discussed with Martin Brumm on dev list ('Terrain XML definitions)
-
-* Define Terrain in Defaults:
-
-        <Defaults>
-           	<Terrain type="mountain" cost="80" />
-           	<Terrain type="river" cost="40" />
-        </Defaults>
-
-* Terrain on Hexes:
-
-        <Hex name="D8" tile="0"/>
-        	<Terrain type="mountain"/>
-        </Hex>
-
-* Terrain on Edges:
-
-        <Edge from="D8" to="E9">
-        	<Terrain type="river" />
-        </Edge>
-    
-* This also allows moving the impassable definitions from Hexes to Edges:
-
-        <Edge from="D8" to="E9">
-        	<Impassable />
-        </Edge>
+* Define Valuable interface and implement that to Portofolios and Certificates
+  
         
 ### Designation of Implementation Levels
 
 There was a discussion on dev list ('Specification of implementation levels for different 18xx games in Rails') how to better define the maturity and implementation of 18xx games.
 
-**TODO (2.1):** Still open...
+**TODO:** 
 
-### Rotation attribute in TileSet.xml (todo, sfy)
+* Finalize discussion and implement that in Rails
 
-Requested by Oliver Heck on dev list ('Tile orientation in 1835'):
-Add rotation attribute that allows game-specific rotation defaults for tiles.
-
-**TODO (2.1):** Still open...
         
 ## Rails 2.0 Bugs
 
@@ -135,10 +69,13 @@ From Pieter Lust reported on 1.7.12 on user list ('Bug with Prussian dividends i
 Prussian dividends are not always calculated correctly.
 
 From Volker Schnell on 1.7.12 on dev list ('Rails 1.7.2, 1835 problems'):
-Problems with priority deal and share selling in start round if broken by
-operating round.
+
+* Priority deal not correct during start round interrupted by operating round: Fixed with test game. 
+* Share selling in second+ start round not allowed: Still to be fixed.
 
 From John David Galt on 1.7.12 on dev list ('Bug, 1.7.12, 1835, buying shares'):
+
+
 Shares allowed to buy not offered to player
 
 From Volker Schnell on 1.7.12 on dev list ('1835 Shareprice of Pru at the End of an SR'):
@@ -211,6 +148,13 @@ From Peter Lindholm on 1880 Rails Issues in 1.8.7:
         
 ## Rails 2.1+ Features
 
+### Train buying
+
+**TODO:***
+ 
+* Question: What is the general definition of a route? Currently: Run 2 train, if Revenue > 0, there is a route
+* Route check => Forced Train Purchase (2.1)
+
 ### Turn-based realtime play
 Idea is to base it on Google Play Game Services.
 Currently Java on Desktop not supported directly, but it is possible to use the REST-API. For REST there is a Java 1.6 support and several REST-API client libraries.
@@ -234,7 +178,71 @@ Either replace batik library (for SVG) display by a more lightweight SVG library
 
 The last missing piece of functionality for 1830.
 
+### UI Tables
+
+**Done:** Prototype available, testing possible in 18NL (and 18Lummer)
+
+**TODO:** 
+
+* Add missing functionality (2.1)
+
+### Create UI Hierarchy
+
+Create a class hierarchy for the swing UI classes similar to the one for the Rails core engine.
+
+**Done:** Define interfaces (UIRoot, UIItem)
+
+**TODO (2.1):** Implement interfaces
+
+### Merging RailsItem and RailsModel
+
+Let RailsItem implement Model by Default and drop RailsModel abstract class.
+
+Advantage: This reduces complexity of the class hierarchy with little performance cost.
+
+**TODO (2.1)**: Should this be done?
+
+### XML terrain definition
+
+**TODO (2.1):**
+Discussed with Martin Brumm on dev list ('Terrain XML definitions)
+
+* Define Terrain in Defaults:
+
+        <Defaults>
+           	<Terrain type="mountain" cost="80" />
+           	<Terrain type="river" cost="40" />
+        </Defaults>
+
+* Terrain on Hexes:
+
+        <Hex name="D8" tile="0"/>
+        	<Terrain type="mountain"/>
+        </Hex>
+
+* Terrain on Edges:
+
+        <Edge from="D8" to="E9">
+        	<Terrain type="river" />
+        </Edge>
+    
+* This also allows moving the impassable definitions from Hexes to Edges:
+
+        <Edge from="D8" to="E9">
+        	<Impassable />
+        </Edge>
+
+
+### Rotation attribute in TileSet.xml (todo, sfy)
+
+Requested by Oliver Heck on dev list ('Tile orientation in 1835'):
+Add rotation attribute that allows game-specific rotation defaults for tiles.
+
+**TODO (2.1):** Still open...
+
 ### Support of game variants
+
+**TODO (2.1):**
 
 Discussed on dev list ('Variants and GameOptions', '1835 Schlesien'):
 
