@@ -1,30 +1,27 @@
-#Sell Restriction during First (Stock) Round
+#Sell Restriction during First (Share) Round
 
-To have some precise definitions, I use the following in the document:
+In 18xx rules in general it is not clearly defined, if the passing of all players during the auction of privates (or other means to distribute them) implies that the sell restriction for shares of public companies is not valid anymore.
 
-**StartRound(s):** Rounds that use auction/distributions mechanism for share distribution
+For those games implemented in Rails there are two rule sets (1856, 1889) which deviate from the standard 1830 interpretation. In the latter games passing during the private auction do not remove the sell restriction.
 
-**ShareRound(s):** Rounds where shares are bought/sold in the standard 18xx fashion
+## GameOption: FirstRoundSellRestriction
 
-Usually the last StartRound evolves into the first ShareRound.
+To allow game groups to have different opinions, how to read and interpret the rules, a new GameOption is added. This allows to remove the sell restriction after 
 
-**FirstRound:** Is the first round of the game, ends after all players pass in sequence
+**FirstRound:** first round of the game ends with all player passing
 
-**FirstShareRound:** Is the first round of the game with public certificates offered
+**FirstShareRound:** first round, which has public certificates (outside the start package) offered to players, ends with all player passing
 
-If the StartRound is not finished by all players passing, the FirstRound is identical to the FirstShareRound.
-
-## Summary
+## Default Settings per Games
 
 Sell Restriction is GameOption with two choices: FirstRound or FirstShareRound. Defaults are selected according to the rules summary below.
 
-**FirstRound**: 1830 (18Kaas, 18Lummer), 1880, 18AL, 18GA
+**FirstRound**: 1830 (18Kaas, 18Lummer), 1835, 1880, 18AL, 18GA
 
 **FirstShareRound**: 1856, 1889
 
-1835 and 1851 do not allow selling of shares, that have not operated once.
+1851 does not allow selling in any company which has not operated.
 18EU has no share trading at the start of the game.
-
 
 ## 1830 (Avalon Hill/CLASSIC)
 
@@ -74,9 +71,9 @@ Certificates may not be sold in the first stock round.
 
 ### Rails implementation
 
-**Sell restriction:** for shares of all companies, that have not operated once (except PR)
+**Sell restriction:** FirstRound
 
-This is an implicit FirstRound restriction, as the BY can start operating during the StartRound already 
+Remark: There is an additional restriction for all companies, that have been floated in the current share round (except PR) .This is an implicit FirstRound restriction. It is NOT an implicit FirstShareRound restriction, as BY can start operating before the StartPacket is fully sold. 
 
 ### 1835 rules ###
 
@@ -107,9 +104,9 @@ sind sofort nach Inbetriebnahme handelbar).
 
 ### Rails implementation
 
-**Sell restriction:** for shares of all companies, that have not operated once, 
+**Sell restriction:** N/A 
 
-This is an implicit FirstRound restriction.
+Remark: There is an additional restriction for all companies, that have not operated once.  This is an implicit FirstShareRound restriction. 
 
 ### 1851 rules ###
 
