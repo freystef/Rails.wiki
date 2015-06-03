@@ -132,7 +132,8 @@ Operating Round may not be sold
 
 **Name of StartRound:** Initial Stock Round(s)
 
-** Mayfair rules**
+**Mayfair rules**
+
 <cite>During the initial stock round, players may purchase, but not sell certificates.
 </cite> (Playing 1856 - Initial Stock Round(s))
 
