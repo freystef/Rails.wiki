@@ -3,11 +3,13 @@
 To have some precise definitions, I use the following in the document:
 
 **StartRound(s):** Rounds that use auction/distributions mechanism for share distribution
+
 **ShareRound(s):** Rounds where shares are bought/sold in the standard 18xx fashion
 
 Usually the last StartRound evolves into the first ShareRound.
 
 **FirstRound:** Is the first round of the game, ends after all players pass in sequence
+
 **FirstShareRound:** Is the first round of the game with public certificates offered
 
 If the StartRound is not finished by all players passing, the FirstRound is identical to the FirstShareRound.
@@ -17,6 +19,7 @@ If the StartRound is not finished by all players passing, the FirstRound is iden
 Sell Restriction is GameOption with two choices: FirstRound or FirstShareRound. Defaults are selected according to the rules summary below.
 
 **FirstRound**: 1830 (18Kaas, 18Lummer), 1880, 18AL, 18GA
+
 **FirstShareRound**: 1856, 1889
 
 1835 and 1851 do not allow selling of shares, that have not operated once.
@@ -46,7 +49,7 @@ Players are not allowed to SELL any certificates during the FIRST Stock Round.
 </cite>
 (Chapter 12.0)
 
-** Steve Thomas 1830 Rules Clarification (16th May 1999) **
+**Steve Thomas 1830 Rules Clarification (16th May 1999)**
 
 <cite> Others forbid the sale of stock until the Stock Round after the one in which Corporation stock is first sold. In both cases, these interpretations are unsupported by the rules as written, all authorities, and my group.
 </cite>
@@ -79,7 +82,7 @@ This is an implicit FirstRound restriction, as the BY can start operating during
 
 **Name of StartRound:** Erste Aktienrunde / First Share Round
 
-**Regeln der zweiten Deutsche Auflage **
+**Regeln der zweiten Deutsche Auflage**
 
 <cite> In oder vor der Aktienrunde in der eine AG (außer Preußen) in Betrieb
 geht, dürfen Aktien dieser Gesellschaft nicht an den Bank-Pool verkauft
@@ -88,7 +91,7 @@ haben, bevor ihre Aktien verkäuflich werden (Ausnahme: Preußenaktien
 sind sofort nach Inbetriebnahme handelbar).
 </cite> (Chapter 2.6.3.2)
 
-**2nd Edition translation by John Webley **
+**2nd Edition translation by John Webley**
 
 <cite> No shares may be sold during the first share round.
 </cite> (Chapter 7.1)
@@ -127,9 +130,9 @@ Operating Round may not be sold
 
 ### 1856 rules ###
 
-**Name of StartRounds(!):** Initial Stock Round(s)
+**Name of StartRound:** Initial Stock Round(s)
 
-** Mayfair rules **
+** Mayfair rules**
 <cite>During the initial stock round, players may purchase, but not sell certificates.
 </cite> (Playing 1856 - Initial Stock Round(s))
 
