@@ -6,3 +6,4 @@ Wiki for Rails - An 18xx moderator program
 
 [Privates: Special Tile and Token Laying](PrivatesTileToken)
 
+[Rules: Sell restrictions during first (share) round](FirstRoundSellRestriction)
