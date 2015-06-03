@@ -1,8 +1,12 @@
 #Sell Restriction during First (Share) Round
 
-In 18xx rules in general it is not clearly defined, if the passing of all players during the auction of privates (or other means to distribute them) implies that the sell restriction for shares of public companies is not valid anymore.
+Most 18xx rule that selling shares during the first (share) round is not allowed. However it is not always exactly defined, when the first (share) round is over.
 
-For those games implemented in Rails there are two rule sets (1856, 1889) which deviate from the standard 1830 interpretation. In the latter games passing during the private auction do not remove the sell restriction.
+Does all player passing in sequence during the auction end the first stock round? Or is merely the auction interrupted for a short operating round and then the first share round resumed?
+
+For 1830 the standard interpretation (see Steve Thomas clarification) is that all player passing removes the sale restriction regardless if it is during the auction or not.
+
+However for all games currently implemented in Rails there are two rule sets (1856, 1889) which deviate from the standard 1830 interpretation. In the latter games passing during the private auction does not remove the sell restriction.
 
 ## GameOption: FirstRoundSellRestriction
 
