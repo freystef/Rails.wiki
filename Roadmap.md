@@ -15,6 +15,10 @@ Token lays are similar, it is possible to lay a token for any company on any fre
 
 ## 2.0 Rails Improvements (in progress)
 
+### Windows installer
+
+Based on launch4j. 
+
 ### Tile and Token lays
 
 **Done:** 
