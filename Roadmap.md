@@ -2,7 +2,7 @@
 
 ## Beta 3 Improvements
 
-* Added implementation that allows correct handling of the sell restriction during the first round of an 1xx games. For details refer to (FirstRoundSellRestriction)
+* Added implementation that allows correct handling of the sell restriction during the first round of an 1xx games. For details refer to [the document on the details] (FirstRoundSellRestriction)
 
 ## 2.0 Rails Improvements
 
