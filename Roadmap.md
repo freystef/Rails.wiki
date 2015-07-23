@@ -2,9 +2,18 @@
 
 ## Beta 3 Improvements
 
-* Added implementation that allows correct handling of the sell restriction during the first round of an 1xx games. For details refer to [the document on the details] (FirstRoundSellRestriction)
+* Added implementation that allows correct handling of the sell restriction during the first round of an 18xx games. There is a new GameOption that decides when the sell restriction ends.
+`	<GameOption name="FirstRoundSellRestriction" values="First Round,First Stock Round" default="First Round" /> `
 
-## 2.0 Rails Improvements
+More information are found [here] (FirstRoundSellRestriction).
+
+* Correction of the map is possible for tile and token lays
+
+During the correction mode tile lays are possible anywhere on the map. Only upgrades are possible, no downgrades. Terrain costs are ignored and (if required) have to be assigned to a company with a cash correction. 
+
+Token lays are similar, it is possible to lay a token for any company on any free slot of the map. Token lays however take the costs into account, so if the token lay should be free of charge, it has to be adjusted by a cash correction.
+
+## 2.0 Rails Improvements (in progress)
 
 ### Tile and Token lays
 
@@ -13,7 +22,7 @@
 
 **TODO:**
 
-* Special tile and token lays: Cover all edge cases / rules ambiguities, see 
+* Special tile and token lays: Cover all edge cases / rules ambiguities, see [document on special tiles and token lays.](PrivatesTileToken)
 
 ### Total worth calculation
 
