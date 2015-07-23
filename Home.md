@@ -1,4 +1,4 @@
-# Wiki for Rails - An 18xx moderator program
+# Wiki for Rails
  
 * [Rails 2.x Roadmap](Roadmap)
 
