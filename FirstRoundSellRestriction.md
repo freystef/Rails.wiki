@@ -127,7 +127,7 @@ Operating Round may not be sold
 
 ### Rails implementation
 
-**Sell restriction:** During FirstShareRound
+**Sell restriction:** During FirstStockRound
 
 ### 1856 rules ###
 
@@ -172,7 +172,7 @@ During his turn in a Share Round a player can sell as many shares as he wishes, 
 
 ### Rails implementation
 
-**Sell restriction:** During FirstShareRound
+**Sell restriction:** During FirstStockRound
 
 ### 1889 rules ###
 
