@@ -2,7 +2,7 @@
 
 ## Beta 3 Improvements
 
-* Added implementation 
+* Added implementation that allows correct handling of the sell restriction during the first round of an 1xx games. For details refer to (FirstRoundSellRestriction)
 
 ## 2.0 Rails Improvements
 
@@ -13,7 +13,7 @@
 
 **TODO:**
 
-* Special tile and token lays: Cover all edge cases / rules ambiguities, see separate document on Special Privates
+* Special tile and token lays: Cover all edge cases / rules ambiguities, see 
 
 ### Total worth calculation
 
@@ -177,4 +177,3 @@ and would do the following:
 
 * OBB auto-close after laying of both tiles
 * Transfer of presidency: Allow old president to choose the share(s) received in return.
-
