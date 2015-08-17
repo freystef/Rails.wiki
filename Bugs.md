@@ -49,8 +49,6 @@
 
 ## Start Window
 * Duplicate player names are not checked, silent error
-* Opens Option panel on choosing different game
-* Does not add another player on mouse click 
 
 ## Potential Bugs
 
