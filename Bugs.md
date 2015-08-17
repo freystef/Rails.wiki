@@ -1,5 +1,13 @@
 # Rails 2.0 Bugs
 
+## Bugs fixed in Beta 4 Release
+
+### UI Bugs
+* fixed bug in GameSetupWindow that prevented selection of the next player name by mouse
+* fixed bug in GameSetupWindow to show options after selection of a different game
+* Fixed UI problem in StartRoundWindow: did not show the correct info text for start items
+* Removed stock space coordinates from par prices in Game Status window
+
 ## Bugs fixed in Beta 3 Release
 
 ### Fixed 1830 bugs:
