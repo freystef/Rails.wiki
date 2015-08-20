@@ -20,7 +20,7 @@ Unfortunately this nearly never addressed in the rule book, in most cases the an
 - 1856/WS&R: No need for tile lay first.
 - 18GA/W&S: No need for tile lay first.
 
-**Implemenation**
+**Implementation**
 
 - 1830/D&H: Only offer the special token lay if the special tile has been executed in that turn. Later it is not possible anymore (see Mayfair rules).
 (Same is true for 18Kaas/D&H)
@@ -75,129 +75,129 @@ Below I have summarized all attributes of the special company as given by the ga
 
 #### D&H - Delaware & Hudson
 
-Type: Tile + Token
-Location: F16
+- Type: Tile + Token
+- Location: F16
 
-Ownership: only available to owning company
+- Ownership: only available to owning company
 
 **Tile lay**
-tile - 57 (not reserved)
-when - in Tile Lay phase
-extra - no
-connected - no
-free - no (cost of mountain = 120)
-reserved - no (except blocking before bought by company)
+- tile: 57 (not reserved)
+- when: in Tile Lay phase
+- extra: no
+- connected: no
+- free: no (cost of mountain = 120)
+- reserved: no (except blocking before bought by company)
 
 **Token lay**
-when - in Token Lay phase
-extra - no [AH General Clarification]
-connected - no
-free - yes
-reserved - no
-requires tile laid: ??? (current implementation allows token lay without tile lay - similar to W&SR)
+- when: in Token Lay phase
+- extra: no [AH General Clarification]
+- connected: no
+- free: yes
+- reserved: no
+- requires tile laid: ??? (current implementation allows token lay without tile lay: similar to W&SR)
 
-Private closes: never
+- Private closes: never
 
-Separate execution [Mayfair]:
-After other company lay tile, special token lay no longer available
-After own tile lay, token lay no longer available in future turns
-After own token lay, tile lay in future turns: ???
+**Separate execution** [Mayfair]:
+- After other company lay tile, special token lay no longer available
+- After own tile lay, token lay no longer available in future turns
+- After own token lay, tile lay in future turns: ???
 
 ### 1835
 
-#### NF - Nuernberg / Fuerth
+#### NF: Nuernberg / Fuerth
  
-Type: Token only
-Location: L14 (preprinted green double cities with 2 narrow curves)
+- Type: Token only
+- Location: L14 (preprinted green double cities with 2 narrow curves)
 
-Ownership: available to all companies of owning player
+- Ownership: available to all companies of owning player
 
 **Token lay**
-when - (anytime, especially) in Tile Lay phase 
+- when: (anytime, especially) in Tile Lay phase 
 [optional: only in Token Lay phase / Rick Westermann supplemental rule]
-extra - yes
-connected - no
-free - yes
-reserved - no
-requires tile laid - N/A (already on map)
+- extra: yes
+- connected: no
+- free: yes
+- reserved: no
+- requires tile laid: N/A (already on map)
 
-Private closes: after special token lay
+- Private closes: after special token lay
 
-#### Pfb - Pfalzbahn 
+#### Pfb: Pfalzbahn 
 
-Type: Tile + Token
-Location: L6 (yellow double cities)
+- Type: Tile + Token
+- Location: L6 (yellow double cities)
 
-Ownership: available to all companies of owning player
+- Ownership: available to all companies of owning player
 
 **Tile lay**
-tiles - all available (green phase only)
-when - in Tile Lay phase
-extra - yes
-connected - no
-free - yes (however there is no cost on L6 anyway)
-reserved - no
+- tiles: all available (green phase only)
+- when: in Tile Lay phase
+- extra: yes
+- connected: no
+- free: yes (however there is no cost on L6 anyway)
+- reserved: no
 
 **Token lay**
-when - (anytime, especially) in Tile Lay phase
+- when: (anytime, especially) in Tile Lay phase
 Remark: station marker of BA has to be laid first [german rules 2nd ed]
 [optional: only in Token Lay phase / Rick Westermann supplemental rule]
-extra - yes
-connected - no
-free - yes
-reserved - no
-requires tile laid - yes [german rules 2nd ed]
+- extra: yes
+- connected: no
+- free: yes
+- reserved: no
+- requires tile laid: yes [german rules 2nd ed]
 
-Private closes: after special token lay
+- Private closes: after special token lay
 
-Separate execution: 
-yes, token after tile lay possible, even by different companies
+**Separate execution** 
+- yes, token after tile lay possible, even by different companies
 
 ### 1856
 
-##### W&SR - Waterloo & Saugeen Railway 
+##### W&SR: Waterloo & Saugeen Railway 
 
-Type: Tile + Token
-Location: I12 (yellow double cities)
+- Type: Tile + Token
+- Location: I12 (yellow double cities)
 
-Ownership: only available to owning company
+- Ownership: only available to owning company
 
 **Tile lay**
-tile - 59 (not reserved)
-when - in Tile Lay phase
-extra - no
-connected - no
-free - no (however there is no cost on I12 anyway)
-reserved - no (except blocking before bought by company)
+- tile: 59 (not reserved)
+- when: in Tile Lay phase
+- extra: no
+- connected: no
+- free: no (however there is no cost on I12 anyway)
+- reserved: no (except blocking before bought by company)
 
 **Token lay**
-when - in Token Lay phase
-extra - no
-connected - no
-free - yes
-reserved - no
-requires tile laid - no [Lou Jerkich rules clarification]
+- when: in Token Lay phase
+- extra: no
+- connected: no
+- free: yes
+- reserved: no
+- requires tile laid: no [Lou Jerkich rules clarification]
 Remark: owner tile laying company chooses token location
 
-Private closes: after either tile and token lay
+- Private closes: after either tile and token lay
 
-Separate execution:
+**Separate execution**
 no, as private will close after either action
 
 ### 18GA
 
-#### W&S - Waycross & Southern 
+#### W&S: Waycross & Southern 
 
-Type: Token only
+- Type: Token only
 
-Token lay:
-when - in Token lay phase
-extra - no
-connected - no
-free - yes
-reserved - no (not even blocked for tile if owned by player)
+**Token lay**
+- when: in Token lay phase
+- extra: no
+- connected: no
+- free: yes
+- reserved: no (not even blocked for tile if owned by player)
 
-Remark: Bug in Rails: Allows Special tile lay
+Remark: Bug in Rails. Allows Special tile lay
 
 
 ### 18Kaas
