@@ -4,10 +4,11 @@
 
 ### 18NL supported
 
+See <a href="http://www.ohley.de/18nl/start.htm">18NL documentation</a>.
+
 ### Tile and Token lays
 
 Implementation of edge cases / rules ambiguities, see [document on special tiles and token lays.](PrivatesTileToken)
-
 
 ## Beta 3 Improvements
 

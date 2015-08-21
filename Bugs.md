@@ -6,6 +6,9 @@
 * fixed display of tokens in hex tooltip
 * fixed display of tokens of map for 4-slots cities (e.g. NYC in 1830 Coalfields)
 
+### Fixed 1835 bugs:
+* (partial) fix for 1835: swap of presidency after prussian merger round: exchange 10% before 5% shares
+
 ## Bugs fixed in Beta 4 Release
 
 ### Fixed UI Bugs
@@ -63,7 +66,7 @@
 * Shows Investor Home number below exchanged Token until the OR ends (Investors get closed only at the end of the round currently)
 
 ### 1835 bugs
-* After president change there is no way to select the certificates to exchange (this is done by the previous director), first step: select optimal choice
+* After president change there is no way to select the certificates to exchange (this is done by the previous director), partial fix is implemented: prefer 10% to 5%
 
 ## Start Window
 * Duplicate player names are not checked, silent error
