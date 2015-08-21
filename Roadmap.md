@@ -1,5 +1,14 @@
 # Rails 2.x Roadmap
 
+## RC 1 Improvements
+
+### 18NL supported
+
+### Tile and Token lays
+
+Implementation of edge cases / rules ambiguities, see [document on special tiles and token lays.](PrivatesTileToken)
+
+
 ## Beta 3 Improvements
 
 ### First round sell restriction
@@ -19,14 +28,6 @@ Token lays are similar, it is possible to lay a token for any company on any fre
 
 Based on launch4j. 
 
-### Tile and Token lays
-
-**Done:** 
-* Full rule complying Tile and Token lays
-
-**TODO:**
-
-* Special tile and token lays: Cover all edge cases / rules ambiguities, see [document on special tiles and token lays.](PrivatesTileToken)
 
 ### Total worth calculation
 
@@ -35,8 +36,6 @@ Based on launch4j.
 **TODO:**
 
 * Define Valuable interface and implement that to Portofolios and Certificates
-     
-        
         
 ## Rails 2.1+ Features
 
