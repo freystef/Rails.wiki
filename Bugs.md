@@ -1,8 +1,14 @@
 # Rails 2.0 Bugs
 
+## Bugs fixed in Beta 5/RC 1 Release (not yet released)
+ 
+### Fixed UI Bugs
+* fixed display of tokens in hex tooltip
+* fixed display of tokens of map for 4-slots cities (e.g. NYC in 1830 Coalfields)
+
 ## Bugs fixed in Beta 4 Release
 
-### UI Bugs
+### Fixed UI Bugs
 * fixed bug in GameSetupWindow that prevented selection of the next player name by mouse
 * fixed bug in GameSetupWindow to show options after selection of a different game
 * Fixed UI problem in StartRoundWindow: did not show the correct info text for start items
