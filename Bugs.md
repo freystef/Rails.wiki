@@ -1,11 +1,15 @@
 # Rails 2.0 Bugs
 
-## Bugs fixed in Beta 5/RC 1 Release (not yet released)
+## Bugs fixed in Beta 5 Release (not yet released)
  
 ### Fixed UI Bugs
 * fixed display of tokens in hex tooltip
 * fixed display of tokens of map for 4-slots cities (e.g. NYC in 1830 Coalfields)
-
+* in StartRoundWindow the priority player indication is updated
+ 
+### Fixed 1830 (and derivatives) Bugs
+* fixed bug during auction that zero price private was bought by wrong player
+ 
 ### Fixed 1835 bugs:
 * (partial) fix for 1835: swap of presidency after prussian merger round: exchange 10% before 5% shares
 

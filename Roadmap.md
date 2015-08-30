@@ -1,6 +1,6 @@
 # Rails 2.x Roadmap
 
-## RC 1 Improvements
+## Beta 5 Improvements
 
 ### 18NL supported
 
@@ -9,6 +9,7 @@ See <a href="http://www.ohley.de/18nl/start.htm">18NL documentation</a>.
 ### Tile and Token lays
 
 Implementation of edge cases / rules ambiguities, see [document on special tiles and token lays.](PrivatesTileToken)
+For 1835 a new option allows to select the Westermann ruling that NF/PfB token powers are restricted to the token lay step
 
 ## Beta 3 Improvements
 
