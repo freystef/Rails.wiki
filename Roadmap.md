@@ -195,4 +195,3 @@ and would do the following:
 ### 1835
 
 * OBB auto-close after laying of both tiles
-* Transfer of presidency: Allow old president to choose the share(s) received in return.
