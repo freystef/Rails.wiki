@@ -4,12 +4,21 @@
 
 ### 18NL supported
 
-See <a href="http://www.ohley.de/18nl/start.htm">18NL documentation</a>.
+18NL is mainly 1830 on a new map. For details about the game see <a href="http://www.ohley.de/18nl/start.htm">18NL documentation</a>.
 
 ### Tile and Token lays
 
 Implementation of edge cases / rules ambiguities, see [document on special tiles and token lays.](PrivatesTileToken)
-For 1835 a new option allows to select the Westermann ruling that NF/PfB token powers are restricted to the token lay step
+
+### 1835
+* New implementation to exchange the president certificate, for details see [document on selling the president certificate.](SellingPresident)
+
+* A new game option allows to select the Westermann ruling that NF/PfB token powers are restricted to the token lay step
+
+## Beta 4 Improvements
+
+### Windows launcher (installer)
+A Windows exe wrapper based on launch4j added. 
 
 ## Beta 3 Improvements
 
@@ -25,10 +34,6 @@ During the correction mode tile lays are possible anywhere on the map. Only upgr
 Token lays are similar, it is possible to lay a token for any company on any free slot of the map. Token lays however take the costs into account, so if the token lay should be free of charge, it has to be adjusted by a cash correction.
 
 ## 2.0 Rails Improvements (in progress)
-
-### Windows installer
-
-Based on launch4j. 
 
 
 ### Total worth calculation
