@@ -4,7 +4,7 @@
 
 ### 18NL supported
 
-18NL is mainly 1830 on a new map. For details about the game see <a href="http://www.ohley.de/18nl/start.htm">18NL documentation</a>.
+For details of the game see <a href="http://www.ohley.de/18nl/start.htm">18NL documentation</a>.
 
 ### Tile and Token lays
 
