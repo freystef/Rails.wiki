@@ -1,6 +1,6 @@
 # Rails 2.0 Bugs
 
-## Bugs fixed in Beta 5 Release (not yet released)
+## Bugs fixed in Beta 5 Release
  
 ### Fixed UI Bugs
 * fixed display of tokens in hex tooltip
