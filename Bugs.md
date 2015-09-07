@@ -1,5 +1,14 @@
 # Rails 2.0 Bugs
 
+## Bugs fixed in upcoming Release
+
+### Fixed UI Bugs
+* Player worth is updated by any stock price change
+
+### Fixed 1835 bugs
+* fixed undo bug for share selling in 1835: previously the stock price adjustment was ignored
+* fixed bug that PR stock price raises even if M2 was not exchanged into PR president
+
 ## Bugs fixed in Beta 5 Release
  
 ### Fixed UI Bugs
