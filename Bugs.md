@@ -1,6 +1,6 @@
 # Rails 2.0 Bugs
 
-## Bugs fixed in upcoming Release
+## Bugs fixed in Release Candidate 1
 
 ### Fixed UI Bugs
 * Player worth is updated by any stock price change
