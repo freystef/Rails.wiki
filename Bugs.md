@@ -1,5 +1,17 @@
 # Rails 2.0 Bugs
 
+## Bugs fixed in Release Candidate 2
+
+### Fixed 18EU bugs
+* fixed bug that prevented playing through initial auction
+* fixed 18EU offboard modifier for Red-To-Red bonuses
+
+### Fixed 1880 bugs
+* added missing Stockmarket field F8
+
+### Fixed 1856 bugs
+* removal of private "Ship" company moved to phase 5 (first 6 train)
+
 ## Bugs fixed in Release Candidate 1
 
 ### Fixed UI Bugs
